@@ -28,4 +28,6 @@ final webRtcAvailableProvider = Provider<bool>((ref) => webRtcOn(ref.watch(opera
 
 bool androidSystemFeaturesOn(String os) => os != 'ohos' && os != 'ios';
 
-bool webRtcOn(String os) => os != 'ohos';
+// HarmonyOS builds override flutter_webrtc with an OHOS implementation
+// (app/ohos/pubspec_overrides.ohos.yaml); the relay still falls back on failure.
+bool webRtcOn(String os) => true;

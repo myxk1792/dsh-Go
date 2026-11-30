@@ -751,9 +751,9 @@ void main() {
     expect(androidSystemFeaturesOn('ios'), isFalse);
   });
 
-  test('turning those off on iOS leaves its WebRTC path alone', () {
+  test('WebRTC is available wherever its implementation is built in', () {
     expect(webRtcOn('android'), isTrue);
     expect(webRtcOn('ios'), isTrue);
-    expect(webRtcOn('ohos'), isFalse);
+    expect(webRtcOn('ohos'), isTrue);
   });
 }

@@ -34,3 +34,7 @@ dependency_overrides:
       url: https://atomgit.com/oh-flutter/flutter_packages.git
       path: packages/webview_flutter/webview_flutter
       ref: webview_flutter-v4.13.1-ohos-1.0.2
+  flutter_webrtc:
+    git:
+      url: https://github.com/myxk1792/flutter-webrtc.git
+      ref: ohos-1.5.2-dsh.1
